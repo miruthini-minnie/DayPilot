@@ -1,0 +1,91 @@
+body{
+    font-family:'Segoe UI',sans-serif;
+
+    background:linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background:white;
+    width:600px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:5px;
+}
+
+p{
+    text-align:center;
+}
+
+.input-area{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+    flex-wrap:wrap;
+}
+
+input,
+select{
+    padding:10px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+li{
+    list-style:none;
+    margin-top:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .container{
+    background:#1e1e1e;
+}
+
+.dark input,
+.dark select{
+    background:#333;
+    color:white;
+}
+
+.dark button{
+    background:#555;
+    color:white;
+}
+#todayDate{
+    font-size:14px;
+    color:#666;
+}
+
+.dark #todayDate{
+    color:#ccc;
+}

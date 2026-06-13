@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DayPilot</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+   <h1>✈️ DayPilot</h1>
+
+<p id="todayDate"></p>
+
+<p>Plan. Focus. Finish.</p>
+
+    <button onclick="toggleDarkMode()">
+        🌙 Dark Mode
+    </button>
+
+    <hr>
+
+    <h3>Today's Goal</h3>
+
+    <input
+        type="text"
+        id="goalInput"
+        placeholder="Enter today's goal">
+
+    <button onclick="saveGoal()">
+        Save Goal
+    </button>
+
+    <p id="goalDisplay"></p>
+
+    <hr>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a task">
+
+        <select id="priority">
+            <option value="🔴 High">🔴 High</option>
+            <option value="🟡 Medium">🟡 Medium</option>
+            <option value="🟢 Low">🟢 Low</option>
+        </select>
+
+        <input type="date" id="dueDate">
+
+        <button onclick="addTask()">
+            Add
+        </button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <h3 id="progress">
+        Completed: 0/0
+    </h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
